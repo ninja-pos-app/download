@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download Ninja · تحميل نينجا</title>
+<meta name="description" content="Download Ninja, the POS and restaurant management system for cafés and restaurants. Runs on Windows, works without internet.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --green:#6DBE45; --green-deep:#3E6B29; --ink:#191D19; --ink-2:#232823; --cream:#F3F1EE; --card:#FFFFFF; --text:#161514; --muted:#6B665F; --line:#E7E3DE; --wa:#1FA855; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--cream); color:var(--text); font:400 17px/1.6 Montserrat, Cairo, system-ui, sans-serif; }
+  html[lang=ar] body { font-family:Cairo, Montserrat, system-ui, sans-serif; }
+  a { color:inherit; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  header.top { background:var(--ink); color:#fff; }
+  .bar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .brand img { width:40px; height:40px; object-fit:contain; }
+  .brand b { font:800 22px/1 Montserrat, sans-serif; letter-spacing:.12em; }
+  .brand small { display:block; font:600 11px/1.3 Montserrat, sans-serif; letter-spacing:.08em; color:#B9E79B; text-transform:uppercase; margin-top:4px; }
+  .lang { border:1px solid rgba(255,255,255,.25); background:transparent; color:#fff; border-radius:999px; padding:7px 16px; font:700 14px/1 inherit; cursor:pointer; }
+  .lang:hover { background:rgba(255,255,255,.08); }
+  .hero { background:var(--ink); color:#fff; padding:28px 0 64px; }
+  .hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; }
+  .hero h1 { font-size:clamp(32px,5vw,52px); line-height:1.12; margin:0 0 14px; font-weight:800; }
+  .hero h1 em { font-style:normal; color:var(--green); }
+  .hero p.lead { color:#D8DDD5; font-size:18px; margin:0 0 26px; max-width:520px; }
+  .dl { display:inline-flex; align-items:center; gap:12px; background:var(--green); color:#12200E; text-decoration:none; font-weight:800; font-size:19px; padding:16px 28px; border-radius:14px; box-shadow:0 10px 30px rgba(109,190,69,.35); transition:transform .15s, box-shadow .15s; }
+  .dl:hover { transform:translateY(-2px); box-shadow:0 14px 34px rgba(109,190,69,.45); }
+  .dl svg { width:22px; height:22px; flex:none; }
+  .meta { margin-top:14px; color:#AEB5AB; font-size:14px; }
+  .shot { border-radius:16px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.55); border:1px solid rgba(255,255,255,.08); background:#fff; }
+  .shot img { display:block; width:100%; height:auto; }
+  section.block { padding:56px 0 8px; }
+  h2 { font-size:clamp(24px,3.4vw,32px); margin:0 0 8px; font-weight:800; }
+  .sub { color:var(--muted); margin:0 0 26px; }
+  .steps { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(4,1fr); gap:16px; counter-reset:s; }
+  .steps li { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; counter-increment:s; }
+  .steps li::before { content:counter(s); display:inline-grid; place-items:center; width:36px; height:36px; border-radius:50%; background:var(--ink); color:var(--green); font:800 17px/1 Montserrat, sans-serif; margin-bottom:12px; }
+  .steps h3 { margin:0 0 6px; font-size:18px; }
+  .steps p { margin:0; color:var(--muted); font-size:15px; }
+  .warn { margin-top:18px; display:grid; grid-template-columns:auto 1fr; gap:18px; align-items:center; background:#FAF4E5; border:1px solid #EADBB5; border-radius:16px; padding:18px 20px; }
+  .warn p { margin:0; font-size:15px; color:#5E4A1E; }
+  .smartscreen { width:250px; background:#0F6CBD; color:#fff; border-radius:8px; padding:14px 16px 12px; font:400 12px/1.4 'Segoe UI', sans-serif; direction:ltr; text-align:left; }
+  .smartscreen b { display:block; font-size:15px; margin-bottom:6px; font-weight:600; }
+  .smartscreen u { color:#fff; font-weight:600; }
+  .smartscreen .btns { display:flex; justify-content:flex-end; gap:6px; margin-top:10px; }
+  .smartscreen .btns span { border:1px solid rgba(255,255,255,.6); padding:3px 10px; border-radius:3px; }
+  .smartscreen .btns .go { background:#fff; color:#0F6CBD; font-weight:600; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .card h3 { margin:0 0 10px; font-size:19px; }
+  .card ul { margin:0; padding-inline-start:20px; color:var(--muted); }
+  .card ul li { margin:4px 0; }
+  .card ul li b { color:var(--text); font-weight:700; }
+  .contact { margin:56px 0 0; background:var(--ink); color:#fff; border-radius:20px; padding:32px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  .contact h2 { margin:0 0 4px; }
+  .contact p { margin:0; color:#C9CFC6; }
+  .wa { display:inline-flex; align-items:center; gap:10px; background:var(--wa); color:#fff; text-decoration:none; font-weight:800; padding:14px 24px; border-radius:12px; white-space:nowrap; }
+  .wa:hover { background:#178A45; }
+  .wa svg { width:22px; height:22px; }
+  footer { padding:32px 0 44px; color:var(--muted); font-size:14px; text-align:center; }
+  [data-lang] { display:none; }
+  html[lang=en] [data-lang=en], html[lang=ar] [data-lang=ar] { display:revert; }
+  @media (max-width:860px) {
+    .hero-grid, .two { grid-template-columns:1fr; }
+    .steps { grid-template-columns:1fr 1fr; }
+    .warn { grid-template-columns:1fr; }
+    .smartscreen { width:100%; max-width:320px; }
+  }
+  @media (max-width:520px) { .brand small { display:none; } .steps { grid-template-columns:1fr; } .dl { width:100%; justify-content:center; } .contact { padding:24px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="./"><img src="assets/ninja-mark-white.png" alt=""><span><b>NINJA</b><small>POS &amp; Restaurant Management System</small></span></a>
+  <button class="lang" id="lang" type="button" aria-label="Language">English</button>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1 data-lang="ar">حمّل <em>نينجا</em> لكافيهك أو مطعمك</h1>
+    <h1 data-lang="en">Download <em>Ninja</em> for your café or restaurant</h1>
+    <p class="lead" data-lang="ar">الكاشير، الترابيزات، المخزون، الفريق والمرتبات، والتقارير، في نظام واحد على ويندوز. بيشتغل من غير إنترنت، وبيحدّث نفسه لوحده.</p>
+    <p class="lead" data-lang="en">The till, tables, stock, team and payroll, and reports, in one system on Windows. It works without internet and updates itself.</p>
+    <a class="dl" id="download" href="https://github.com/ninja-pos-app/download/releases/latest/download/Ninja-Setup.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+      <span data-lang="ar">تحميل نينجا لويندوز</span><span data-lang="en">Download Ninja for Windows</span>
+    </a>
+    <p class="meta" data-lang="ar">ويندوز 10 أو 11 · آخر نسخة دايمًا · محتاج مفتاح ترخيص من نينجا عشان يشتغل</p>
+    <p class="meta" data-lang="en">Windows 10 or 11 · always the latest version · needs a licence key from Ninja to run</p>
+  </div>
+  <div class="shot"><img src="assets/point-of-sale.webp" alt="Ninja point of sale" width="2160" height="1350"></div>
+</div></section>
+
+<main class="wrap">
+  <section class="block">
+    <h2 data-lang="ar">التثبيت في ٤ خطوات</h2><h2 data-lang="en">Install in 4 steps</h2>
+    <p class="sub" data-lang="ar">حوالي ١٠ دقايق، وبعدها نينجا بيمشيك خطوة بخطوة في تجهيز مكانك.</p>
+    <p class="sub" data-lang="en">About 10 minutes, then Ninja walks you through setting up your place.</p>
+    <ol class="steps">
+      <li><h3 data-lang="ar">حمّل وافتح الملف</h3><h3 data-lang="en">Download and open it</h3>
+        <p data-lang="ar">دوس على زرار التحميل فوق، وبعد ما يخلص افتح ملف Ninja-Setup.</p><p data-lang="en">Press the download button above, then open Ninja-Setup when it finishes.</p></li>
+      <li><h3 data-lang="ar">ثبّت نينجا</h3><h3 data-lang="en">Install Ninja</h3>
+        <p data-lang="ar">سيب الفولدر المقترح ودوس Next لحد Finish. أيقونة نينجا هتبقى على سطح المكتب.</p><p data-lang="en">Keep the suggested folder and press Next until Finish. Ninja's icon appears on the desktop.</p></li>
+      <li><h3 data-lang="ar">ابعت كود الجهاز</h3><h3 data-lang="en">Send the computer code</h3>
+        <p data-lang="ar">أول ما نينجا يفتح هيظهر كود الجهاز. دوس "ابعت الكود على واتساب" وهيوصلنا على طول.</p><p data-lang="en">Ninja opens on its activation screen with this computer's code. Press "Send the code on WhatsApp" and it reaches us.</p></li>
+      <li><h3 data-lang="ar">الصق المفتاح وابدأ</h3><h3 data-lang="en">Paste the key and start</h3>
+        <p data-lang="ar">هنبعتلك مفتاح الترخيص، الصقه ودوس تفعيل، وبعدها جهّز النشاط والمنيو والفريق.</p><p data-lang="en">We send you a licence key. Paste it, press Activate, then set up your business, menu and team.</p></li>
+    </ol>
+    <div class="warn">
+      <div class="smartscreen" aria-hidden="true"><b>Windows protected your PC</b>Microsoft Defender SmartScreen prevented an unrecognized app from starting.<br><u>More info</u><div class="btns"><span class="go">Run anyway</span><span>Don't run</span></div></div>
+      <p data-lang="ar"><b>لو ويندوز طلّع الرسالة الزرقا دي:</b> دوس <b>More info</b> وبعدين <b>Run anyway</b>. ده بيظهر لأي برنامج جديد من النت، والملف ده من نينجا مباشرة. نينجا كمان بيتأكد من ملفاته بنفسه كل ما يفتح، ولو أي ملف اتغيّر مش بيشتغل.</p>
+      <p data-lang="en"><b>If Windows shows this blue message:</b> press <b>More info</b>, then <b>Run anyway</b>. Windows shows it for new programs from the internet; this file comes straight from Ninja. Ninja also checks its own files every time it opens, and will not run if any were changed.</p>
+    </div>
+  </section>
+
+  <section class="block two">
+    <div class="card">
+      <h3 data-lang="ar">اللي محتاجه</h3><h3 data-lang="en">What you need</h3>
+      <ul data-lang="ar"><li><b>لابتوب أو كمبيوتر ويندوز</b> (10 أو 11)</li><li><b>طابعة إيصالات</b> 80 أو 58 مم (اختياري)</li><li><b>درج كاش</b> متوصّل بالطابعة (اختياري)</li><li><b>كاميرا</b> للحضور والدخول بالوجه (اختياري)</li><li><b>إنترنت</b> بس لتطبيق الموبايل والنسخة الاحتياطية على جوجل درايف، والبيع شغال من غيره</li></ul>
+      <ul data-lang="en"><li><b>A Windows laptop or PC</b> (10 or 11)</li><li><b>A receipt printer</b>, 80 or 58 mm (optional)</li><li><b>A cash drawer</b> plugged into the printer (optional)</li><li><b>A camera</b> for Face ID sign-in and attendance (optional)</li><li><b>Internet</b> only for the owners' phone app and the Google Drive backup; selling works without it</li></ul>
+    </div>
+    <div class="card">
+      <h3 data-lang="ar">بعد التثبيت</h3><h3 data-lang="en">After installing</h3>
+      <ul data-lang="ar"><li><b>بيحدّث نفسه:</b> لما تنزل نسخة جديدة نينجا بيسألك وبيثبّتها لوحده</li><li><b>بياناتك عندك:</b> على جهازك، مع نسخة احتياطية يومية مشفرة على جوجل درايف بتاعك</li><li><b>مساعدة جوه النظام</b> بالعربي والإنجليزي في كل شاشة</li><li><b>تابلت أو موبايل</b> ككاشير إضافي على نفس الواي فاي</li></ul>
+      <ul data-lang="en"><li><b>It updates itself:</b> when a new version is out, Ninja asks and installs it</li><li><b>Your data stays with you:</b> on your computer, with a daily encrypted backup to your own Google Drive</li><li><b>Help inside the system</b> in English and Arabic, on every screen</li><li><b>A tablet or phone</b> as an extra till on the same Wi-Fi</li></ul>
+    </div>
+  </section>
+
+  <div class="contact">
+    <div><h2 data-lang="ar">محتاج مساعدة أو مفتاح ترخيص؟</h2><h2 data-lang="en">Need help or a licence key?</h2>
+      <p data-lang="ar">كلّمنا على واتساب، وهنساعدك في التثبيت والتجهيز.</p><p data-lang="en">Message us on WhatsApp and we will help you install and set up.</p></div>
+    <a class="wa" href="https://wa.me/201022935824" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+      <span data-lang="ar">واتساب 01022935824</span><span data-lang="en">WhatsApp 01022935824</span></a>
+  </div>
+</main>
+
+<footer><div class="wrap">Ninja · POS &amp; Restaurant Management System · <span data-lang="ar">الصور من كافيه تجريبي</span><span data-lang="en">Pictures from a demo café</span></div></footer>
+
+<script>
+  // Arabic for Arabic browsers, English otherwise; the button switches and the choice is remembered on this device.
+  const html = document.documentElement, btn = document.getElementById('lang');
+  function setLang(l) {
+    html.lang = l; html.dir = l === 'ar' ? 'rtl' : 'ltr'; btn.textContent = l === 'ar' ? 'English' : 'العربية';
+    document.title = l === 'ar' ? 'تحميل نينجا · Download Ninja' : 'Download Ninja · تحميل نينجا';
+    try { localStorage.setItem('ninja-lang', l); } catch (e) { /* private window */ }
+  }
+  let saved = null; try { saved = localStorage.getItem('ninja-lang'); } catch (e) { /* private window */ }
+  // A link can choose too: ...?lang=ar or ...?lang=en
+  const asked = new URLSearchParams(location.search).get('lang');
+  setLang(asked === 'ar' || asked === 'en' ? asked : saved || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en'));
+  btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
+</script>
+</body>
+</html>
